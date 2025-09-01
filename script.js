@@ -9,3 +9,23 @@ if (num < 50) {
 } else {
   console.log("error");
 }
+
+
+// homework2
+
+let name1 = "Mariam";
+console.log(name1 == "Mariam" ? "true" : "false");
+
+
+// homework3
+
+let name2 = "Mariam";
+
+switch (name2) {
+  case "Mariam":
+    console.log("true");
+    break;
+  default:
+    console.log("false");
+    break;
+}
